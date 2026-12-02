@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*
+secrets/
+.ssh/
+.codex/
+.claude/
+
+# Runtime state and evidence
+*.sqlite*
+*.db
+*.db-wal
+*.db-shm
+*.log
+*.jsonl
+*.patch
+runs/
+worktrees/
+artifacts/
+qualification/
+request.json
+result.json
+run.json
+summary.json
+manifest.json
+task.md
+prompt.md
